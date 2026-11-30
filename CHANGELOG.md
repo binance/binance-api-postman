@@ -1,5 +1,18 @@
 # Changelog
 
+## 65.1.0 - 2026-11-30
+
+**Derivatives Trading Portfolio Margin**
+
+### Added (6)
+
+- `DELETE /papi/v1/cm/algo/allOpenOrders`
+- `DELETE /papi/v1/cm/algo/order`
+- `GET /papi/v1/cm/algo/algoOrder`
+- `GET /papi/v1/cm/algo/allAlgoOrders`
+- `GET /papi/v1/cm/algo/openAlgoOrders`
+- `POST /papi/v1/cm/algo/order`
+
 ## 65.0.0 - 2026-11-27
 
 **Derivatives Trading COIN Futures**

@@ -251,6 +251,546 @@
           }
         },
         {
+          "name": "Query Current CM Open Algo Order (USER_DATA)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/algoOrder",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "algoOrder"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "algoId",
+                  "value": "2146760",
+                  "description": "Algo order ID",
+                  "disabled": true
+                },
+                {
+                  "key": "clientAlgoId",
+                  "value": "6B2I9XVcJpCjqPAJ4YoFX7",
+                  "description": "Client algo order ID",
+                  "disabled": true
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Query CM Algo Order History (USER_DATA)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/allAlgoOrders",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "allAlgoOrders"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "symbol",
+                  "value": "BTCUSD_PERP",
+                  "description": "",
+                  "disabled": false
+                },
+                {
+                  "key": "algoId",
+                  "value": "2146760",
+                  "description": "Only return orders >= this algoId",
+                  "disabled": true
+                },
+                {
+                  "key": "startTime",
+                  "value": "1770130294138",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "endTime",
+                  "value": "1770736694138",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "limit",
+                  "value": "500",
+                  "description": "Default 500; max 1000",
+                  "disabled": true
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cancel All CM Algo Open Orders (TRADE)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/allOpenOrders",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "allOpenOrders"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "symbol",
+                  "value": "BTCUSD_PERP",
+                  "description": "Symbol",
+                  "disabled": false
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Query All Current CM Open Algo Orders (USER_DATA)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/openAlgoOrders",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "openAlgoOrders"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "algoType",
+                  "value": "CONDITIONAL",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "symbol",
+                  "value": "BTCUSD_PERP",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "algoId",
+                  "value": "2146760",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cancel CM Algo Order (TRADE)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/order",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "order"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "algoId",
+                  "value": "2146760",
+                  "description": "Algo order ID",
+                  "disabled": true
+                },
+                {
+                  "key": "clientAlgoId",
+                  "value": "6B2I9XVcJpCjqPAJ4YoFX7",
+                  "description": "Client algo order ID",
+                  "disabled": true
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "New CM Algo Order (TRADE)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/papi/v1/cm/algo/order",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "papi",
+                "v1",
+                "cm",
+                "algo",
+                "order"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "algoType",
+                  "value": "CONDITIONAL",
+                  "description": "Only support `CONDITIONAL`",
+                  "disabled": false
+                },
+                {
+                  "key": "symbol",
+                  "value": "BTCUSD_PERP",
+                  "description": "",
+                  "disabled": false
+                },
+                {
+                  "key": "side",
+                  "value": "BUY",
+                  "description": "",
+                  "disabled": false
+                },
+                {
+                  "key": "positionSide",
+                  "value": "BOTH",
+                  "description": "Default `BOTH` for One-way Mode; `LONG` or `SHORT` for Hedge Mode",
+                  "disabled": true
+                },
+                {
+                  "key": "type",
+                  "value": "STOP",
+                  "description": "Conditional order type",
+                  "disabled": false
+                },
+                {
+                  "key": "timeInForce",
+                  "value": "IOC",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "quantity",
+                  "value": "1",
+                  "description": "Order quantity measured by contract number. Cannot be sent with `closePosition`=`true`(Close-All)",
+                  "disabled": true
+                },
+                {
+                  "key": "price",
+                  "value": "750.000",
+                  "description": "Order price",
+                  "disabled": true
+                },
+                {
+                  "key": "triggerPrice",
+                  "value": "750.000",
+                  "description": "Trigger price",
+                  "disabled": true
+                },
+                {
+                  "key": "workingType",
+                  "value": "MARK_PRICE",
+                  "description": "Trigger price type. Default `CONTRACT_PRICE`",
+                  "disabled": true
+                },
+                {
+                  "key": "priceMatch",
+                  "value": "OPPONENT",
+                  "description": "Can't be passed together with `price`",
+                  "disabled": true
+                },
+                {
+                  "key": "closePosition",
+                  "value": "true",
+                  "description": "Close-All, used with `STOP_MARKET` or `TAKE_PROFIT_MARKET`.",
+                  "disabled": true
+                },
+                {
+                  "key": "priceProtect",
+                  "value": "true",
+                  "description": "Price protection. Default `false`",
+                  "disabled": true
+                },
+                {
+                  "key": "reduceOnly",
+                  "value": "true",
+                  "description": "Cannot be sent in Hedge Mode; cannot be sent with `closePosition`=`true`",
+                  "disabled": true
+                },
+                {
+                  "key": "activatePrice",
+                  "value": "700",
+                  "description": "Used with `TRAILING_STOP_MARKET`, default as latest price",
+                  "disabled": true
+                },
+                {
+                  "key": "callbackRate",
+                  "value": "1",
+                  "description": "Used with `TRAILING_STOP_MARKET`, min 0.1, max 20 (1 = 1%)",
+                  "disabled": true
+                },
+                {
+                  "key": "clientAlgoId",
+                  "value": "6B2I9XVcJpCjqPAJ4YoFX7",
+                  "description": "Unique id among open orders. Auto-generated if not sent",
+                  "disabled": true
+                },
+                {
+                  "key": "newOrderRespType",
+                  "value": "ACK",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "selfTradePreventionMode",
+                  "value": "NONE",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
           "name": "Cancel All CM Open Orders (TRADE)",
           "request": {
             "method": "DELETE",
