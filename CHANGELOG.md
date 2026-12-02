@@ -1,5 +1,15 @@
 # Changelog
 
+## 66.0.0 - 2026-12-02
+
+**Margin Trading**
+
+### Changed (1)
+
+- Deleted parameter `listenKey`
+  - affected endpoints:
+    - `PUT /sapi/v2/margin/listen-key`
+
 ## 65.1.0 - 2026-11-30
 
 **Derivatives Trading Portfolio Margin**

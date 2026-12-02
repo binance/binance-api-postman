@@ -152,7 +152,7 @@
       "name": "Tokenized",
       "item": [
         {
-          "name": "Bstocks Corporate Action Records (USER_DATA)",
+          "name": "bStocks Corporate Action Records (USER_DATA)",
           "request": {
             "method": "GET",
             "header": [

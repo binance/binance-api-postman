@@ -320,14 +320,7 @@
                 "listen-key"
               ],
               "variable": [],
-              "query": [
-                {
-                  "key": "listenKey",
-                  "value": "listenKey_example",
-                  "description": "",
-                  "disabled": false
-                }
-              ]
+              "query": []
             }
           }
         },
