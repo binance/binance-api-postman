@@ -1,5 +1,13 @@
 # Changelog
 
+## 66.1.0 - 2026-12-03
+
+**Margin Trading**
+
+### Added (1)
+
+- `GET /sapi/v2/margin/capital-flow`
+
 ## 66.0.0 - 2026-12-02
 
 **Margin Trading**
