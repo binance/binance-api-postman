@@ -1,5 +1,13 @@
 # Changelog
 
+## 66.2.0 - 2026-12-17
+
+**Wallet**
+
+### Added (1)
+
+- `POST /sapi/v1/capital/withdraw/cancel`
+
 ## 66.1.0 - 2026-12-03
 
 **Margin Trading**

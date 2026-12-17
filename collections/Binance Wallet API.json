@@ -698,6 +698,70 @@
           }
         },
         {
+          "name": "Cancel Withdraw (USER_DATA)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-MBX-APIKEY",
+                "value": "",
+                "description": "API KEY",
+                "disabled": false
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "description": "",
+                "disabled": false
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": []
+            },
+            "url": {
+              "raw": "{{url}}/sapi/v1/capital/withdraw/cancel",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "sapi",
+                "v1",
+                "capital",
+                "withdraw",
+                "cancel"
+              ],
+              "variable": [],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "b6ae22b3aa844210a7041aee7589627c",
+                  "description": "Withdrawal id",
+                  "disabled": false
+                },
+                {
+                  "key": "recvWindow",
+                  "value": "5000",
+                  "description": "",
+                  "disabled": true
+                },
+                {
+                  "key": "timestamp",
+                  "value": "",
+                  "description": "UTC timestamp in ms",
+                  "disabled": false
+                },
+                {
+                  "key": "signature",
+                  "value": "",
+                  "description": "Signature",
+                  "disabled": false
+                }
+              ]
+            }
+          }
+        },
+        {
           "name": "Withdraw History (supporting network) (USER_DATA)",
           "request": {
             "method": "GET",
@@ -748,7 +812,7 @@
                 {
                   "key": "status",
                   "value": "0",
-                  "description": "0(0: Email Sent, 2: Awaiting Approval 3: Rejected 4: Processing 6: Completed)",
+                  "description": "0(0: Email Sent, 1: Cancelled, 2: Awaiting Approval, 3: Rejected, 4: Processing, 6: Completed, 7: Pending Top-Up)",
                   "disabled": true
                 },
                 {
